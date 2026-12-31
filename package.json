@@ -14,7 +14,7 @@
   "dependencies": {
     "@types/cli-progress": "^3.11.2",
     "@types/lodash": "^4.14.198",
-    "@types/node": "^24.0.3",
+    "@types/node": "^26.6.1",
     "@types/textversionjs": "^1.1.2",
     "@types/tough-cookie": "^4.0.3",
     "cli-progress": "^3.12.0",
